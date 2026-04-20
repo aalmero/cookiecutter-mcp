@@ -1,0 +1,12 @@
+{
+  "project_name": "My Service",
+  "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-') }}-mcp",
+  "package_name": "{{ cookiecutter.project_slug.replace('-', '_') }}",
+  "project_description": "A Model Context Protocol (MCP) server for {{ cookiecutter.project_name }}",
+  "author": "MCP Contributors",
+  "api_base_url": "https://api.example.com/v1",
+  "api_auth_type": ["bearer_token", "basic_auth"],
+  "api_key_env_var": "{{ cookiecutter.project_name.upper().replace(' ', '_') }}_API_KEY",
+  "python_version": "3.11",
+  "fastmcp_version": "2.0.0"
+}

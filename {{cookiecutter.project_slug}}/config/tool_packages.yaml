@@ -1,0 +1,16 @@
+# {{ cookiecutter.project_name }} MCP Tool Packages Configuration
+# The server loads tools based on the MCP_TOOL_PACKAGE environment variable.
+# If MCP_TOOL_PACKAGE is not set, 'full' is loaded.
+
+none: []
+
+read_only:
+  - list_items
+  - get_item
+
+full:
+  - list_items
+  - get_item
+  - create_item
+  - update_item
+  - delete_item
